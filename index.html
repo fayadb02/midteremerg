@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Serenity Yoga Studio</title>
+  <meta name="description" content="Serenity Yoga — classes, instructors, and wellness to help you find balance." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="brand">
+        <a href="#" class="logo">Serenity<span> Yoga</span></a>
+      </div>
+
+      <button class="nav-toggle" aria-controls="primary-menu" aria-expanded="false" aria-label="Open menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <ul id="primary-menu" class="nav-links" role="menubar">
+        <li role="none"><a role="menuitem" href="#home">Home</a></li>
+        <li role="none"><a role="menuitem" href="#classes">Classes</a></li>
+        <li role="none"><a role="menuitem" href="#instructors">Instructors</a></li>
+        <li role="none"><a role="menuitem" href="#about">About</a></li>
+        <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="cta-wrap">
+        <button class="btn primary" id="open-booking" aria-haspopup="dialog">Book a Class</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <section id="home" class="hero" aria-label="Introductory section">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1>Find your inner peace</h1>
+        <p class="lead">Balance your mind and body with gentle, expert-led classes at Serenity Yoga.</p>
+        <div class="hero-actions">
+          <a class="btn primary large" href="#classes">Join a Class</a>
+          <a class="btn ghost" href="#about">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="classes" class="section container" aria-labelledby="classes-title">
+      <h2 id="classes-title">Our Classes</h2>
+      <p class="muted">From slow restorative sessions to energizing power flow — find a class that suits you.</p>
+      <div class="grid cards">
+        <article class="card" aria-labelledby="c1-title">
+          <img src="images/jose-vazquez-UUf5nxhEhAs-unsplash.jpg" alt="Morning refresh" loading="lazy">
+          <div class="card-body">
+            <h3 id="c1-title">Morning Flow</h3>
+            <p class="small">Gentle vinyasa to wake your body and calm your mind. Beginner friendly.</p>
+            <button class="link book-now" data-class="Morning Flow">Book Morning Flow</button>
+          </div>
+        </article>
+
+        <article class="card" aria-labelledby="c2-title">
+          <img src="images/anupam-mahapatra-Vz0RbclzG_w-unsplash.jpg" alt="Yoga class in a studio with sunlight" loading="lazy">
+          <div class="card-body">
+            <h3 id="c2-title">Power Yoga</h3>
+            <p class="small">Dynamic sequences focused on strength, stamina and mobility.</p>
+            <button class="link book-now" data-class="Power Yoga">Book Power Yoga</button>
+          </div>
+        </article>
+
+        <article class="card" aria-labelledby="c3-title">
+          <img src="images/jared-rice-NTyBbu66_SI-unsplash.jpg" alt="Person meditating in a quiet space" loading="lazy">
+          <div class="card-body">
+            <h3 id="c3-title">Mindful Meditation</h3>
+            <p class="small">Guided practices designed to build attention, calm and resilience.</p>
+            <button class="link book-now" data-class="Mindful Meditation">Book Meditation</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="instructors" class="section alt container" aria-labelledby="instructors-title">
+      <h2 id="instructors-title">Meet Our Instructors</h2>
+      <p class="muted">Experienced, compassionate teachers to guide your practice.</p>
+      <div class="grid instructors">
+        <figure class="instructor-card">
+          <img src="images/mediamodifier-kIx9tCZYpOY-unsplash.jpg" alt="Instructor - Maya" loading="lazy">
+          <figcaption>
+            <strong>Maya Lee</strong>
+            <span class="small muted">Hatha & Restorative</span>
+          </figcaption>
+        </figure>
+
+        <figure class="instructor-card">
+          <img src="images/ale-romo-_MaF87Cv9Bg-unsplash.jpg" alt="Instructor - Daniel" loading="lazy">
+          <figcaption>
+            <strong>Daniel Kim</strong>
+            <span class="small muted">Vinyasa & Mobility</span>
+          </figcaption>
+        </figure>
+
+        <figure class="instructor-card">
+          <img src="images/margaret-young-TdtcXYPtw5U-unsplash.jpg" alt="Instructor - Sara" loading="lazy">
+          <figcaption>
+            <strong>Sara Young</strong>
+            <span class="small muted">Meditation & Breathwork</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="about" class="section container" aria-labelledby="about-title">
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 id="about-title">About Serenity Yoga</h2>
+          <p>Serenity Yoga is a community-first studio where movement, breath and connection come together. We welcome students of all backgrounds and levels. Our mission is to create a safe, inclusive space for healing and growth.</p>
+          <ul>
+            <li>Inclusive classes for all levels</li>
+            <li>Small class sizes</li>
+            <li>Accessible pricing & drop-in options</li>
+          </ul>
+          <button class="btn primary" id="open-booking-2" aria-haspopup="dialog">Book Your First Class</button>
+        </div>
+        <div class="about-image" aria-hidden="true">
+          <img src="images/marea-wellness-t1ZWU4gifk4-unsplash.jpg" alt="Students practicing yoga in studio" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section alt container" aria-labelledby="testimonials-title">
+      <h2 id="testimonials-title">What people say</h2>
+      <div class="grid testimonials">
+        <blockquote class="testimonial">
+          <p>"Serenity Yoga changed my morning routine — the instructors are kind and the classes are excellent."</p>
+          <cite>— Sarah M.</cite>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <p>"I feel stronger and calmer after just a few weeks. Great community."</p>
+          <cite>— Jamal R.</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="booking" class="section container" aria-labelledby="booking-title">
+      <h2 id="booking-title">Book a Class</h2>
+      <p class="muted">Fill out the booking form and we'll get back to you.</p>
+      <form id="booking-form" class="booking-form" action="#" method="post" aria-label="Book a class form">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="class">Class</label>
+        <select id="class" name="class" required>
+          <option>Morning Flow</option>
+          <option>Power Yoga</option>
+          <option>Mindful Meditation</option>
+        </select>
+
+        <label for="date">Preferred date</label>
+        <input id="date" name="date" type="date">
+
+        <button class="btn primary" type="submit">Request Booking</button>
+      </form>
+    </section>
+
+    <section id="contact" class="section container" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p class="muted">Questions? Reach out to us at <a href="mailto:studio@example.com">studio@example.com</a></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p>© 2025 Serenity Yoga Studio</p>
+      </div>
+      <div class="footer-right">
+        <a class="social" href="#" aria-label="Instagram">Instagram</a>
+        <a class="social" href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+<!-- Booking Modal -->
+<div id="booking-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-content" role="document">
+    <button class="modal-close" aria-label="Close booking dialog" data-close>&times;</button>
+    <h3 id="booking-modal-title">Request a booking</h3>
+    <p class="muted">Fill out the form and we'll confirm your booking via email.</p>
+    <form id="modal-booking-form" class="booking-form" action="#" method="post">
+      <label for="m-name">Full name</label>
+      <input id="m-name" name="name" type="text" required>
+
+      <label for="m-class">Class</label>
+      <select id="m-class" name="class" required>
+        <option>Morning Flow</option>
+        <option>Power Yoga</option>
+        <option>Mindful Meditation</option>
+      </select>
+
+      <label for="m-date">Preferred date</label>
+      <input id="m-date" name="date" type="date">
+
+      <div class="modal-actions">
+        <button class="btn primary" type="submit">Send Request</button>
+        <button class="btn ghost" type="button" data-close>Cancel</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+// Mobile nav toggle
+const navToggle = document.querySelector('.nav-toggle');
+const menu = document.getElementById('primary-menu');
+navToggle.addEventListener('click', () => {
+  const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+  navToggle.setAttribute('aria-expanded', !expanded);
+  menu.classList.toggle('open');
+});
+
+// Modal logic
+const openButtons = document.querySelectorAll('#open-booking, #open-booking-2, .book-now');
+const modal = document.getElementById('booking-modal');
+const modalCloseElems = modal.querySelectorAll('[data-close]');
+const firstModalInput = document.getElementById('m-name');
+const modalForm = document.getElementById('modal-booking-form');
+
+function openModal(prefillClass) {
+  modal.setAttribute('aria-hidden', 'false');
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  if(prefillClass) {
+    const sel = document.getElementById('m-class');
+    for(let i=0;i<sel.options.length;i++){ if(sel.options[i].text === prefillClass){ sel.selectedIndex = i; break; } }
+  }
+  setTimeout(()=> firstModalInput.focus(), 100);
+}
+
+function closeModal() {
+  modal.setAttribute('aria-hidden', 'true');
+  modal.classList.remove('open');
+  document.body.style.overflow = '';
+  // return focus to booking button
+  document.getElementById('open-booking').focus();
+}
+
+openButtons.forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    const cls = e.currentTarget.getAttribute('data-class') || null;
+    openModal(cls);
+  });
+});
+
+modalCloseElems.forEach(el => el.addEventListener('click', closeModal));
+modal.addEventListener('keydown', (e) => {
+  if(e.key === 'Escape') closeModal();
+});
+modal.querySelector('.modal-backdrop').addEventListener('click', closeModal);
+
+// Modal form submit (demo)
+modalForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  // simple confirmation UI - replace with real submission in production
+  alert('Booking request sent. We will contact you shortly.');
+  modalForm.reset();
+  closeModal();
+});
+</script>
+
+</body>
+</html>
